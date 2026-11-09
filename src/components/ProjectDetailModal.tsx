@@ -13,7 +13,6 @@ import {
   GraduationCap,
   Sparkles,
   ArrowRight,
-  ShieldCheck,
 } from 'lucide-react';
 
 interface ProjectDetailModalProps {
@@ -60,11 +59,6 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
                     {project.keyMetricHighlight}
                   </span>
                 )}
-
-                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] text-[#78716C] bg-[#FAF8F5]">
-                  <ShieldCheck className="w-3 h-3 text-emerald-600" />
-                  Grounded in Resume
-                </span>
               </div>
 
               <h2 className="text-2xl sm:text-3xl font-bold text-[#1C1A17] tracking-tight">
@@ -164,11 +158,11 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
               </ul>
             </div>
 
-            {/* 4. Technologies Actually Used */}
+            {/* 4. Technologies Used */}
             <div>
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#78716C] mb-3">
                 <Code2 className="w-4 h-4 text-[#2563EB]" />
-                <span>Technologies Actually Used</span>
+                <span>Technologies Used</span>
               </div>
               <div className="flex flex-wrap gap-2">
                 {project.technologies.map((tech) => (
@@ -236,8 +230,8 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
 
           {/* Footer Actions */}
           <div className="p-4 sm:p-6 bg-[#F2EEE7]/80 border-t border-[#E2DDD3] flex items-center justify-between gap-4">
-            <span className="text-xs text-[#78716C]">
-              Ground Truth Checked against Resume
+            <span className="text-xs text-[#78716C] truncate max-w-xs sm:max-w-md">
+              {project.tagline}
             </span>
 
             <div className="flex items-center gap-3">

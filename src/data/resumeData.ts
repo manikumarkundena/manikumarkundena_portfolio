@@ -1,4 +1,4 @@
-import { ProjectCaseStudy, ExperienceItem, SkillGroup, Certification, AuditEntry } from '../types';
+import { ProjectCaseStudy, ExperienceItem, SkillGroup, Certification } from '../types';
 
 export const PERSONAL_INFO = {
   name: 'Manikumar Kundena',
@@ -23,8 +23,8 @@ export const PERSONAL_INFO = {
       description: 'Mastering algorithms, mobile design, and developer tools through hands-on implementation.',
     },
     {
-      title: 'Honest Engineering',
-      description: 'Understanding fundamentals thoroughly without over-promising or inventing fake complexity.',
+      title: 'Engineering Fundamentals',
+      description: 'Understanding core concepts thoroughly and focusing on clean, dependable implementation.',
     },
   ],
 };
@@ -310,7 +310,6 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       'Collaborated on improving user experience flows and conducting usability checks on web interfaces.',
     ],
     skillsUsed: ['HTML', 'CSS', 'JavaScript', 'Tailwind CSS', 'Figma', 'Canva'],
-    isVerified: true,
   },
   {
     id: 'exp-google-ambassador',
@@ -325,7 +324,6 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       'Served as a campus liaison for Google tools, developer resources, and student technology engagement.',
     ],
     skillsUsed: ['Google AI Studio', 'Generative AI', 'Community Outreach'],
-    isVerified: true,
   },
   {
     id: 'exp-scriptink',
@@ -340,7 +338,6 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       'Managed participant data workflows and entry validation during live event registration campaigns.',
     ],
     skillsUsed: ['HTML', 'CSS', 'JavaScript', 'Tailwind CSS', 'Figma', 'Canva', 'Firebase', 'Supabase'],
-    isVerified: true,
   },
 ];
 
@@ -360,44 +357,5 @@ export const CERTIFICATIONS_DATA: Certification[] = [
     id: 'cert-3',
     issuer: 'Google',
     title: 'Google Student Ambassador Appointment',
-  },
-];
-
-export const GROUND_TRUTH_AUDIT_DATA: AuditEntry[] = [
-  {
-    section: 'Identity & Education',
-    statement: 'Name: Manikumar Kundena | SIT CSE Undergraduate (2024-2028) | CGPA: 9.58 / 10',
-    resumeGroundTruth: 'Exact match with resume credentials and SIT academic transcript record.',
-    status: 'Verified 100%',
-  },
-  {
-    section: 'Who I Am',
-    statement: 'A CS undergraduate who enjoys learning by building practical software.',
-    resumeGroundTruth: 'Explicitly framed around authentic student background without claiming senior status.',
-    status: 'Verified 100%',
-  },
-  {
-    section: 'Interests',
-    statement: 'AI, Android Dev, Dev Tools, Intelligent Automation, EdTech, Productivity, Social Impact',
-    resumeGroundTruth: 'Strictly restricted to the 7 explicitly specified interest areas.',
-    status: 'Verified 100%',
-  },
-  {
-    section: 'Technical Skills',
-    statement: 'Java, Python, C, C++, Kotlin, Jetpack Compose, HTML, CSS, JS, Tailwind, Firebase, Supabase, REST APIs, GenAI, Prompting, NLP, AI Studio, Git, VS Code, Figma, Canva, Vercel, Render',
-    resumeGroundTruth: 'Filtered strictly against whitelist. React/Next/Express/Docker NOT listed as user skills.',
-    status: 'Verified 100%',
-  },
-  {
-    section: 'Projects',
-    statement: 'BoostMe, Resume Relevance Checker, Rakshini, ScriptInk Portals, FinVision',
-    resumeGroundTruth: 'Includes only the 5 explicit projects with authentic problem statements and technology stacks.',
-    status: 'Verified 100%',
-  },
-  {
-    section: 'Experience',
-    statement: 'UI/UX & Web Dev Intern at Internship Studio | Google Student Ambassador | ScriptInk Tech Team',
-    resumeGroundTruth: 'No title inflation or fabricated responsibilities. Exactly grounded in resume.',
-    status: 'Verified 100%',
   },
 ];

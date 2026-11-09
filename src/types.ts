@@ -27,7 +27,6 @@ export interface ExperienceItem {
   location: string;
   description: string[];
   skillsUsed: string[];
-  isVerified: boolean;
 }
 
 export interface SkillGroup {
@@ -46,11 +45,4 @@ export interface Certification {
   issuer: string;
   date?: string;
   credentialUrl?: string;
-}
-
-export interface AuditEntry {
-  section: string;
-  statement: string;
-  resumeGroundTruth: string;
-  status: 'Verified 100%' | 'Strictly Grounded';
 }

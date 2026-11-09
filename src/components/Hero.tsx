@@ -9,21 +9,19 @@ import {
   Linkedin,
   Mail,
   FileText,
-  Sparkles,
   ArrowDown,
   CheckCircle2,
 } from 'lucide-react';
 
 interface HeroProps {
   onOpenResume: () => void;
-  onOpenAudit: () => void;
 }
 
-export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenAudit }) => {
+export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
   return (
     <section id="about" className="pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Top Status & Ground Truth pill */}
+        {/* Top Status & Highlights */}
         <motion.div
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
@@ -40,13 +38,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenAudit }) => {
             <span>CGPA: {PERSONAL_INFO.cgpa}</span>
           </span>
 
-          <button
-            onClick={onOpenAudit}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#78716C] bg-[#F2EEE7] hover:bg-[#E8E4DC] hover:text-[#1C1A17] transition-all cursor-pointer"
-          >
-            <Sparkles className="w-3.5 h-3.5 text-amber-600" />
-            <span>100% Resume Grounded</span>
-          </button>
+          <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#78716C] bg-[#F2EEE7] border border-[#E2DDD3]">
+            <MapPin className="w-3.5 h-3.5 text-[#78716C]" />
+            <span>{PERSONAL_INFO.location}</span>
+          </span>
         </motion.div>
 
         {/* Main Name & Headline */}
@@ -67,7 +62,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenAudit }) => {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="mt-6 text-lg sm:text-xl text-[#57534E] leading-relaxed max-w-2xl font-normal"
             >
-              I am <strong className="text-[#1C1A17] font-semibold">not</strong> an expert or a senior engineer. I am a Computer Science undergraduate who genuinely enjoys <span className="text-[#1C1A17] font-medium underline decoration-[#2563EB]/40 underline-offset-4">learning by building practical software</span> to solve real-world problems.
+              I am a Computer Science undergraduate who genuinely enjoys <span className="text-[#1C1A17] font-medium underline decoration-[#2563EB]/40 underline-offset-4">learning by building practical software</span> to solve real-world problems.
             </motion.p>
 
             <motion.p

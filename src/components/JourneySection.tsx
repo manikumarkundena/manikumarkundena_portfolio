@@ -121,12 +121,12 @@ export const JourneySection: React.FC = () => {
             <div className="flex items-center gap-2 mb-6">
               <FileCheck className="w-5 h-5 text-[#2563EB]" />
               <h3 className="text-lg font-bold text-[#1C1A17]">
-                Verified Certifications & Badges
+                Certifications & Achievements
               </h3>
             </div>
 
             <p className="text-xs text-[#78716C] mb-6 leading-relaxed">
-              Strictly grounded in resume records. No fabricated cloud architecture certificates or unearned credentials.
+              Academic honors, technical certificates, and leadership recognitions earned throughout my journey.
             </p>
 
             <div className="space-y-4">

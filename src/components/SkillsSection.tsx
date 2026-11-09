@@ -1,7 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { TECHNICAL_SKILLS_GROUPS } from '../data/resumeData';
-import { Code, Terminal, Cpu, Database, Wrench, ShieldAlert } from 'lucide-react';
 
 export const SkillsSection: React.FC = () => {
   return (
@@ -29,7 +28,7 @@ export const SkillsSection: React.FC = () => {
           transition={{ duration: 0.4, delay: 0.05 }}
           className="text-3xl sm:text-4xl font-bold tracking-tight text-[#1C1A17]"
         >
-          Verified Technical Skills
+          Technical Skills
         </motion.h2>
 
         {/* Description */}
@@ -40,7 +39,7 @@ export const SkillsSection: React.FC = () => {
           transition={{ duration: 0.4, delay: 0.1 }}
           className="mt-3 text-base text-[#57534E] max-w-2xl leading-relaxed"
         >
-          Categorized strictly according to resume experience. No fabricated skill percentage bars, stars, or unearned frameworks.
+          A structured overview of core programming languages, frameworks, developer tools, and technologies I work with.
         </motion.p>
 
         {/* Skills Groups Grid */}
@@ -80,20 +79,6 @@ export const SkillsSection: React.FC = () => {
             </motion.div>
           ))}
         </div>
-
-        {/* Anti-Fabrication Notice */}
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.3 }}
-          className="mt-10 p-4 rounded-xl bg-[#F2EEE7]/80 border border-[#E2DDD3] flex items-center gap-3 text-xs text-[#78716C]"
-        >
-          <ShieldAlert className="w-4 h-4 text-[#2563EB] shrink-0" />
-          <span>
-            <strong>Authenticity Guarantee:</strong> Unmentioned frameworks (such as Docker, Kubernetes, Microservices, or AWS) are intentionally excluded because they do not appear on Manikumar's resume.
-          </span>
-        </motion.div>
       </div>
     </section>
   );

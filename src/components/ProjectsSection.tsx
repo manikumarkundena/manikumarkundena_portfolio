@@ -10,7 +10,6 @@ import {
   Filter,
   Layers,
   Sparkles,
-  ShieldCheck,
 } from 'lucide-react';
 
 interface ProjectsSectionProps {
@@ -76,7 +75,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
               transition={{ duration: 0.4, delay: 0.1 }}
               className="mt-2 text-base text-[#57534E] max-w-2xl"
             >
-              Each project is presented as an honest case study detailing why it was built, my explicit contributions, challenges, and lessons learned.
+              Each project is presented as a case study detailing why it was built, key contributions, challenges, and lessons learned.
             </motion.p>
           </div>
 
@@ -202,7 +201,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
                       </p>
 
                       <p className="text-xs text-[#78716C] font-semibold uppercase tracking-wider mb-2">
-                        Technologies Actually Used
+                        Technologies Used
                       </p>
                       <div className="flex flex-wrap gap-1.5 mb-6">
                         {project.technologies.map((tech) => (

@@ -1,20 +1,42 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Manikumar Kundena — Engineering Portfolio
 
-# Run and deploy your AI Studio app
+Personal engineering portfolio and case studies for **Manikumar Kundena**, Computer Science & Engineering Undergraduate at Siddaganga Institute of Technology (SIT), Bengaluru.
 
-This contains everything you need to run your app locally.
+## 🚀 Projects Featured
+- **BoostMe** — Career preparation & skill self-assessment application
+- **Resume Relevance Checker** — Targeted resume & job description matching tool
+- **Rakshini** — Women safety & emergency response Android application
+- **ScriptInk Registration Portals** — Web registration & management portals for student literary events
+- **FinVision** — Personal finance awareness & visual tracking tool
 
-View your app in AI Studio: https://ai.studio/apps/10c5df32-1ef4-4880-acec-db769a15a881
+## 🛠️ Built With
+- **Framework:** React 19, TypeScript
+- **Styling:** Tailwind CSS 4
+- **Animation:** Motion
+- **Icons:** Lucide React
+- **PDF Generation:** jsPDF
+- **Bundler:** Vite 6
 
-## Run Locally
+## 💻 Local Development
 
-**Prerequisites:**  Node.js
+### Prerequisites
+- Node.js (v18+ recommended)
+- npm
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Setup
+1. Clone the repository and install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+3. Build for production:
+   ```bash
+   npm run build
+   ```
+4. Run type checks:
+   ```bash
+   npm run lint
+   ```
